@@ -2,7 +2,7 @@
 name: mermaid-generic-logic-skill
 description: "文脈: mermaid の図の記法。種類: 一般的な業務知識。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.1.7"
+  skill-version: "0.1.8"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -16,6 +16,7 @@ metadata:
 | xychart の色 | xychart で系列の色を指定するとき、どう書き、1本の棒だけ色を変えるにはどうするか | [xychart-colors.md](references/xychart-colors.md) | — | — |
 | xychart の軸と題 | xychart で軸と題を書くとき、何が置けて、何が重なったり切れたりするか | [xychart-axes.md](references/xychart-axes.md) | — | — |
 | gantt と timeline | gantt・timeline で描くとき、色と並びをどう指定し、何が出せないか | [gantt-timeline.md](references/gantt-timeline.md) | — | — |
+| ディレクトリ構造 | ディレクトリ構造を描くとき、どの図で描き、どう書くか | [directory-tree.md](references/directory-tree.md) | `render-check.md` | — |
 | 描けるかの確かめ方 | mermaid の図を書いたあと、正しく描けるかをどう確かめるか | [render-check.md](references/render-check.md) | — | — |
 
 # 手続きに使う道具
