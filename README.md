@@ -10,15 +10,11 @@ xychart の凡例・色・軸と題、gantt と timeline の色と並び、デ�
 
 ## インストール
 
-Claude Code では、次のようにクローンする。
+プロジェクトのフォルダで、`.agents/skills/` にクローンする。
 
 ```bash
-git clone https://github.com/junyatakechi/mermaid-generic-logic-skill.git ~/.claude/skills/mermaid-generic-logic-skill
+git clone https://github.com/junyatakechi/mermaid-generic-logic-skill.git .agents/skills/mermaid-generic-logic-skill
 ```
-
-Codex では、`~/.claude/skills/` を `~/.agents/skills/` に替えてクローンする。
-
-特定のプロジェクトだけで使うなら、`<プロジェクト>/.claude/skills/`（Codex は `<プロジェクト>/.agents/skills/`）の中でクローンする。
 
 ## セットアップ
 
