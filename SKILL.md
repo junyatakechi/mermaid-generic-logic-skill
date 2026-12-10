@@ -2,7 +2,7 @@
 name: mermaid-generic-logic-skill
 description: "文脈: mermaid の図の記法。種類: 一般的な業務知識。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.1.12"
+  skill-version: "0.2.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://zenn.dev/jayt/articles/agent-skills-judgment-extraction"
@@ -18,6 +18,7 @@ metadata:
 | gantt と timeline | gantt・timeline で描くとき、色と並びをどう指定し、何が出せないか | [gantt-timeline.md](references/gantt-timeline.md) | — | — |
 | ディレクトリ構造 | ディレクトリ構造を描くとき、どの図で描き、どう書くか | [directory-tree.md](references/directory-tree.md) | `render-check.md` | — |
 | 描けるかの確かめ方 | mermaid の図を書いたあと、正しく描けるかをどう確かめるか | [render-check.md](references/render-check.md) | — | — |
+| 並びの直し方 | mermaid の図の並びを直すとき、指定を足すことと外すことの、どちらから試すか | [layout-subtraction.md](references/layout-subtraction.md) | — | — |
 
 # 手続きに使う道具
 
